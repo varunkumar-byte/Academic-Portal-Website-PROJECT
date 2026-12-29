@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BCA Student Portal</h1>
+        <p>My learning journey starts here</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2>Welcome, Students!</h2>
+            <p>Find your subjects, study notes, and useful college information here.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses Syllabus</h2>
+            <ul>
+                <li>Introduction to New Age Computer Science:<br><a href="new age.html" class="notes-button">View 1st Semester Syllabus</a></li>
+                <li>Problem Solving in C:<br><a href="c.html" class="notes-button">View 1st Semester Syllabus</a></li>
+                <li>Environment and Sustainability:<br><a href="evs.html" class="notes-button">View 1st Semester Syllabus</a></li>
+                <li>Foundation of Mathematics-I:<br><a href="math.html" class="notes-button">View 1st Semester Syllabus</a></li>
+                <li>Professional Communication:<br><a href="pc.html" class="notes-button">View 1st Semester Syllabus</a></li>
+                <li>Computer Organization:<br><a href="co.html" class="notes-button">View 1st Semester Syllabus</a></li>
+            </ul>
+        </section>
+
+        <section id="notes">
+            <h2>Study Notes</h2>
+            <p>Select a subject and unit to read notes.</p>
+
+  <div class="note-card">
+    <h3>Environment and Sustainability (EVS)</h3>
+    <button onclick="openPDF('pdfs/EVS-Unit-1.pdf')">
+       Unit 1
+    </button>
+    <button onclick="openPDF('pdfs/EVS-Unit-2.pdf')">
+       Unit 2
+    </button>
+  </div>
+
+  <div class="note-card">
+    <h3>Problem Solving in C</h3>
+    <button onclick="openPDF('pdfs/C-Unit-1.pdf')">
+     Unit 1
+    </button>
+    <button onclick="openPDF('pdfs/C-Unit-2.pdf')">
+     Unit 2
+    </button>
+  </div>
+
+  <div class="note-card">
+    <h3>Foundation of Mathematics-I</h3>
+    <button onclick="openPDF('pdfs/Math-Unit-1.pdf')">
+     Unit 1
+    </button>
+    <button onclick="openPDF('pdfs/Math-Unit-2.pdf')">
+     Unit 2
+    </button>
+  </div>
+
+  <div class="note-card">
+    <h3>Introduction to New Age Computer Science</h3>
+    <button onclick="openPDF('pdfs/Newage-Unit-1.pdf')">
+     Unit 1
+    </button>
+    <button onclick="openPDF('pdfs/Newage-Unit-2.pdf')">
+     Unit 2
+    </button>
+  </div>
+
+  <div class="note-card">
+    <h3>Professional Communication</h3>
+    <button onclick="openPDF('pdfs/PC-Unit-1.pdf')">
+     Unit 1
+    </button>
+    <button onclick="openPDF('pdfs/PC-Unit-2.pdf')">
+      Unit 2
+    </button>
+  </div>
+
+  <div class="note-card">
+    <h3>Computer Organization</h3>
+    <button onclick="openPDF('pdfs/CO-Unit-1.pdf')">
+    Unit 1
+    </button>
+    <button onclick="openPDF('pdfs/CO-Unit-2.pdf')">
+    Unit 2
+    </button>
+  </div>
+            <p id="message"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: Varunpro2281@gmail.com</p>
+            <p>Project by: <strong>V@run_LEGEND</strong></p>
+            <p>College: ABES Engineering College, Ghaziabad</p>
+            <p>Website: <a href="https://share.google/1gr76Bz7qvG4opZU0" target="_blank">ABES Engineering College Website
+            </a></p>
+            <p>City: Shahdara, Delhi-93</p>
+            <p>Country: India</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 V@run_LEGEND BCA Student From ABES-EC</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

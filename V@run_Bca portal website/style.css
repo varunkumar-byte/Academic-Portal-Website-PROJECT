@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background-image: url('Background\ image.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    color: rgb(251, 249, 249);
+    text-shadow: 0 0 5px #0004ff, 0 0 10px #0008ff, 0 0 20px #0009ff, 0 0 40px #0012ff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+nav {
+    background: #001646;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0323f4;
+}
+
+h2 {
+    color: #0303f8;
+    text-shadow: 0 0 5px #06e6f1, 0 0 10px #02e1ff, 0 0 20px #04f3e7, 0 0 40px #02c2f7;
+}
+
+li {
+    margin: 10px 0;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16324f;
+}
+
+footer {
+    background-image: url('Footer-bg-image.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-shadow: 0 0 5px #00ffff, 0 0 10px #0008ff, 0 0 20px #00ffff, 0 0 40px #7004f3;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+
+.note-card {
+  background: #f1f5f9;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border-left: 5px solid #2563eb;
+}
+
+.note-card button {
+  background: #143d7b;
+  color: white;
+  padding: 12px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.note-card button:hover {
+  background: #2563eb;
+}
+
+#sign-in-page {
+  background: linear-gradient(135deg, #000004, #0b0177);
+}
+
+.Sign-in {
+    margin-top: 0%;
+    margin-bottom: 0%;
+  width: 100%;
+  height: 76vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  background: linear-gradient(135deg, #010120, #0a0166);
+}
+
+.login {
+  width: 340px;
+  padding: 30px;
+  border: 1px solid #07f3ff55;
+  border-radius: 22px;
+  background: #ffffff20;
+  backdrop-filter: blur(15px);
+  color: white;
+  text-align: center;
+  box-shadow: 0 20px 50px #0003;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #ffffff55;
+  border-radius: 10px;
+  background: #ffffff20;
+  color: white;
+}
+
+input::placeholder {
+  color: #a6a6a8;
+}
+
+#Greeting {
+    color: rgb(226, 252, 252);
+    text-shadow: 0 0 5px #00ffff, 0 0 10px #0008ff, 0 0 20px #00ffff, 0 0 40px #000000;
+}
+
+#Sign-in-button {
+  width: 100%;
+  padding: 13px;
+  border: 0;
+  border-radius: 10px;
+  background: #1303f7;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#Sign-in-button:hover {
+  background: #00d0ff;
+  color: #000000;
+}
+
+#Sign-in-button:active {
+  background: #1303f7;
+  color: white;
+}
+
+#Sign-up-link {
+  color: #00d0ff;
+  text-decoration: none;
+}
